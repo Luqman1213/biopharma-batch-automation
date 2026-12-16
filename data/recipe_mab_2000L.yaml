@@ -1,0 +1,132 @@
+# Master recipe, ISA-88 structure. Demonstration data, not a GMP document.
+id: RCP-MAB-2000L
+name: Monoclonal antibody production, 2000 L fed-batch
+version: "3.2"
+product: mAb-X1
+
+unit_procedures:
+  - id: UP-100
+    name: Upstream production
+    unit: BR2001
+    operations:
+      - id: OP-110
+        name: Preparation
+        phases:
+          - id: PH-111
+            name: CHARGE
+            duration_min: [25, 45]
+            parameters:
+              working_volume:          # checked once charging is complete
+                setpoint: 1400.0
+                low: 1330.0
+                high: 1470.0
+                unit: kg
+                tag: BR2001_WT107_PV
+                window: [0.9, 1.0]
+          - id: PH-112
+            name: STERILISE
+            duration_min: [40, 70]
+            parameters:
+              temperature:             # sterilisation hold, after the ramp
+                setpoint: 121.0
+                low: 119.0
+                high: 124.0
+                unit: degC
+                tag: BR2001_TIC101_PV
+                window: [0.4, 0.75]
+              pressure:
+                setpoint: 1.2
+                low: 1.0
+                high: 1.6
+                unit: barg
+                tag: BR2001_PT106_PV
+                window: [0.4, 0.75]
+      - id: OP-120
+        name: Culture
+        phases:
+          - id: PH-121
+            name: INOCULATE
+            duration_min: [15, 35]
+            parameters:
+              temperature:
+                setpoint: 37.0
+                low: 36.3
+                high: 37.7
+                unit: degC
+                tag: BR2001_TIC101_PV
+              ph:
+                setpoint: 7.00
+                low: 6.80
+                high: 7.20
+                unit: pH
+                tag: BR2001_AIC102_PV
+          - id: PH-122
+            name: GROWTH
+            duration_min: [220, 320]
+            parameters:
+              temperature:
+                setpoint: 37.0
+                low: 36.5
+                high: 37.5
+                unit: degC
+                tag: BR2001_TIC101_PV
+              ph:
+                setpoint: 7.00
+                low: 6.85
+                high: 7.15
+                unit: pH
+                tag: BR2001_AIC102_PV
+              dissolved_oxygen:
+                setpoint: 40.0
+                low: 30.0
+                high: 60.0
+                unit: "%"
+                tag: BR2001_AIC103_PV
+              agitation:
+                setpoint: 120.0
+                low: 100.0
+                high: 150.0
+                unit: rpm
+                tag: BR2001_SIC104_PV
+          - id: PH-123
+            name: FEED
+            duration_min: [150, 240]
+            parameters:
+              temperature:
+                setpoint: 36.5
+                low: 36.0
+                high: 37.0
+                unit: degC
+                tag: BR2001_TIC101_PV
+              feed_rate:
+                setpoint: 9.0
+                low: 6.0
+                high: 12.0
+                unit: kg/h
+                tag: BR2001_FIC105_PV
+              dissolved_oxygen:
+                setpoint: 40.0
+                low: 25.0
+                high: 60.0
+                unit: "%"
+                tag: BR2001_AIC103_PV
+      - id: OP-130
+        name: Transfer
+        phases:
+          - id: PH-131
+            name: HARVEST
+            duration_min: [45, 90]
+            parameters:
+              temperature:             # after cool-down
+                setpoint: 18.0
+                low: 14.0
+                high: 22.0
+                unit: degC
+                tag: BR2001_TIC101_PV
+                window: [0.5, 1.0]
+              working_volume:
+                setpoint: 700.0
+                low: 0.0
+                high: 2100.0
+                unit: kg
+                tag: BR2001_WT107_PV

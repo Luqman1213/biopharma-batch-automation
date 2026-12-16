@@ -1,0 +1,10 @@
+[project]
+name = "batchlab"
+version = "0.1.0"
+description = "Manufacturing automation toolkit: S88 recipes, tag standards, ISA-18.2 alarm rationalisation, batch review by exception"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy>=1.24", "pyyaml>=6.0", "matplotlib>=3.7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

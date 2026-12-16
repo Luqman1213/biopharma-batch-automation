@@ -1,0 +1,17 @@
+tag,description,eu,unit_id,source
+BR2001_TIC101_PV,Bioreactor jacket temperature control,degC,BR2001,DCS
+BR2001_TIC101_SP,Bioreactor temperature setpoint,degC,BR2001,DCS
+BR2001_AIC102_PV,Bioreactor pH,pH,BR2001,DCS
+BR2001_AIC103_PV,Dissolved oxygen,%,BR2001,DCS
+BR2001_SIC104_PV,Agitator speed,rpm,BR2001,DCS
+BR2001_FIC105_PV,Feed mass flow,kg/h,BR2001,DCS
+BR2001_PT106_PV,Headspace pressure,barg,BR2001,DCS
+BR2001_WT107_PV,Vessel net weight,kg,BR2001,DCS
+CF3010_FIC201_PV,Centrifuge feed flow,kg/h,CF3010,DCS
+CF3010_SIC202_PV,Centrifuge bowl speed,rpm,CF3010,DCS
+br2001_tic101_op,Temperature controller output,%,BR2001,DCS
+BR2001-AIC102-SP,pH setpoint,pH,BR2001,DCS
+BR2001_XIC108_PV,Undefined measured variable loop,,BR2001,DCS
+BR2001_TIC101_VALUE,Temperature process value legacy name,degC,BR2001,legacy
+BR9999_TIC101_PV,Temperature on an unregistered unit,degC,BR9999,legacy
+BR2001_AIC102_PV,Bioreactor pH duplicate row,pH,BR2001,DCS

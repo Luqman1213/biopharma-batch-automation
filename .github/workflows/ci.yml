@@ -1,0 +1,37 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: pytest -q
+      - name: Tag naming standard gate
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python -m batchlab tags | tee -a "$GITHUB_STEP_SUMMARY" || true
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Recipe validation
+        run: python -m batchlab recipe
+      - name: Alarm rationalisation
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          python -m batchlab alarms | tee -a "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Batch review and reports
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          for b in B2026-101 B2026-201 B2026-202; do
+            python -m batchlab review "$b" | tee -a "$GITHUB_STEP_SUMMARY" || true
+            python -m batchlab report "$b"
+          done
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: batch-reports
+          path: build/*

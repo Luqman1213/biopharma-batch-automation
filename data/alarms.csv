@@ -1,0 +1,104 @@
+timestamp,tag,priority,state,description
+2026-11-14 06:40:00,CF3010_SIC202_PV,low,ACT,centrifuge not available
+2026-11-14 07:35:00,BR2001_AIC103_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:35:12,BR2001_SIC104_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:35:24,BR2001_FIC105_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:35:36,BR2001_WT107_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:35:40,BR2001_AIC103_PV,high,RTN,returned to normal
+2026-11-14 07:35:48,BR2001_TIC101_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:35:52,BR2001_SIC104_PV,medium,RTN,returned to normal
+2026-11-14 07:36:00,CF3010_FIC201_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:36:04,BR2001_FIC105_PV,medium,RTN,returned to normal
+2026-11-14 07:36:12,BR2001_AIC103_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:36:16,BR2001_WT107_PV,high,RTN,returned to normal
+2026-11-14 07:36:24,BR2001_SIC104_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:36:28,BR2001_TIC101_PV,medium,RTN,returned to normal
+2026-11-14 07:36:36,BR2001_FIC105_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:36:40,CF3010_FIC201_PV,medium,RTN,returned to normal
+2026-11-14 07:36:48,BR2001_WT107_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:36:52,BR2001_AIC103_PV,high,RTN,returned to normal
+2026-11-14 07:37:00,BR2001_TIC101_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:37:04,BR2001_SIC104_PV,medium,RTN,returned to normal
+2026-11-14 07:37:12,CF3010_FIC201_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:37:16,BR2001_FIC105_PV,medium,RTN,returned to normal
+2026-11-14 07:37:24,BR2001_AIC103_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:37:28,BR2001_WT107_PV,high,RTN,returned to normal
+2026-11-14 07:37:36,BR2001_SIC104_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:37:40,BR2001_TIC101_PV,medium,RTN,returned to normal
+2026-11-14 07:37:48,BR2001_FIC105_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:37:52,CF3010_FIC201_PV,medium,RTN,returned to normal
+2026-11-14 07:38:00,BR2001_WT107_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:38:04,BR2001_AIC103_PV,high,RTN,returned to normal
+2026-11-14 07:38:12,BR2001_TIC101_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:38:16,BR2001_SIC104_PV,medium,RTN,returned to normal
+2026-11-14 07:38:24,CF3010_FIC201_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:38:28,BR2001_FIC105_PV,medium,RTN,returned to normal
+2026-11-14 07:38:36,BR2001_AIC103_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:38:40,BR2001_WT107_PV,high,RTN,returned to normal
+2026-11-14 07:38:48,BR2001_SIC104_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:38:52,BR2001_TIC101_PV,medium,RTN,returned to normal
+2026-11-14 07:39:00,BR2001_FIC105_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:39:04,CF3010_FIC201_PV,medium,RTN,returned to normal
+2026-11-14 07:39:12,BR2001_WT107_PV,high,ACT,transfer sequence deviation
+2026-11-14 07:39:16,BR2001_AIC103_PV,high,RTN,returned to normal
+2026-11-14 07:39:24,BR2001_TIC101_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:39:28,BR2001_SIC104_PV,medium,RTN,returned to normal
+2026-11-14 07:39:36,CF3010_FIC201_PV,medium,ACT,transfer sequence deviation
+2026-11-14 07:39:40,BR2001_FIC105_PV,medium,RTN,returned to normal
+2026-11-14 07:39:52,BR2001_WT107_PV,high,RTN,returned to normal
+2026-11-14 07:40:04,BR2001_TIC101_PV,medium,RTN,returned to normal
+2026-11-14 07:40:16,CF3010_FIC201_PV,medium,RTN,returned to normal
+2026-11-14 08:04:26,BR2001_AIC103_PV,low,ACT,process deviation
+2026-11-14 08:07:43,BR2001_AIC103_PV,low,RTN,returned to normal
+2026-11-14 08:18:51,BR2001_AIC103_PV,low,ACT,process deviation
+2026-11-14 08:23:34,BR2001_AIC103_PV,low,RTN,returned to normal
+2026-11-14 08:31:39,BR2001_PT106_PV,low,ACT,process deviation
+2026-11-14 08:34:30,BR2001_PT106_PV,low,RTN,returned to normal
+2026-11-14 08:40:42,BR2001_AIC103_PV,low,ACT,process deviation
+2026-11-14 08:42:52,BR2001_AIC103_PV,low,RTN,returned to normal
+2026-11-14 09:11:12,BR2001_PT106_PV,low,ACT,process deviation
+2026-11-14 09:14:43,BR2001_PT106_PV,low,RTN,returned to normal
+2026-11-14 10:12:34,BR2001_WT107_PV,low,ACT,process deviation
+2026-11-14 10:18:08,BR2001_WT107_PV,low,RTN,returned to normal
+2026-11-14 11:00:00,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:00:09,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:00:18,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:00:27,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:00:36,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:00:45,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:00:54,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:01:03,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:01:12,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:01:21,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:01:30,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:01:39,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:01:48,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:01:57,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:02:06,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:02:15,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:02:24,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:02:33,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:02:42,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:02:51,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:03:00,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:03:09,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:03:18,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:03:27,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:03:36,BR2001_AIC102_PV,low,ACT,pH near alarm limit
+2026-11-14 11:03:45,BR2001_AIC102_PV,low,RTN,pH near alarm limit
+2026-11-14 11:05:46,BR2001_WT107_PV,low,ACT,process deviation
+2026-11-14 11:06:55,BR2001_WT107_PV,low,RTN,returned to normal
+2026-11-14 11:55:34,BR2001_PT106_PV,low,ACT,process deviation
+2026-11-14 11:57:19,BR2001_PT106_PV,low,RTN,returned to normal
+2026-11-14 12:15:08,BR2001_PT106_PV,low,ACT,process deviation
+2026-11-14 12:19:36,BR2001_PT106_PV,low,RTN,returned to normal
+2026-11-14 13:08:57,BR2001_AIC103_PV,low,ACT,process deviation
+2026-11-14 13:12:49,BR2001_AIC103_PV,low,RTN,returned to normal
+2026-11-14 13:35:34,BR2001_AIC103_PV,low,ACT,process deviation
+2026-11-14 13:41:04,BR2001_AIC103_PV,low,RTN,returned to normal
+2026-11-14 15:22:00,BR2001_PT106_PV,low,ACT,process deviation
+2026-11-14 15:25:31,BR2001_PT106_PV,low,RTN,returned to normal
+2026-11-14 15:51:30,BR2001_AIC103_PV,low,ACT,process deviation
+2026-11-14 15:55:03,BR2001_AIC103_PV,low,RTN,returned to normal
+2026-11-14 16:14:56,BR2001_WT107_PV,low,ACT,process deviation
+2026-11-14 16:17:06,BR2001_WT107_PV,low,RTN,returned to normal
